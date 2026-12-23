@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f1f1f1;
+  color: #333;
+}
+
+header {
+  background: #fff;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+header .container {
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* list on the left, form on the right */
+.home {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 90px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.workout-card {
+  position: relative;
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
+  overflow-wrap: anywhere;
+}
+
+.workout-card h4 {
+  color: #1aac83;
+  font-size: 20px;
+  margin-bottom: 8px;
+  padding-right: 50px;
+}
+
+.workout-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f1f1;
+  color: #333;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #e4e4e4;
+}
+
+.workout-form {
+  align-self: start;
+}
+
+.workout-form h3 {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.workout-form label {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.workout-form input {
+  width: 100%;
+  padding: 9px 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font: inherit;
+  background: #fff;
+}
+
+.workout-form input.invalid {
+  border-color: #e7195a;
+}
+
+.workout-form button {
+  background: #4ea88a;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.workout-form button:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  margin: 20px 0;
+  padding: 12px;
+  background: #ffefef;
+  border: 1px solid #e7195a;
+  border-radius: 4px;
+  color: #e7195a;
+  font-size: 14px;
+}
+
+.workout-card .card-error {
+  color: #e7195a;
+}
+
+@media (max-width: 800px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .home {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
